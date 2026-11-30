@@ -9,7 +9,4 @@ Implementación de una arquitectura paralela híbrida para el procesamiento de m
 ## Requisitos y Ejecución
 - Python 3.9 o superior (no requiere librerías externas).
 
-```bash
-git clone [https://github.com/tu-usuario/analisis-hibrido-transacciones.git](https://github.com/tu-usuario/analisis-hibrido-transacciones.git)
-cd analisis-hibrido-transacciones
-python analisis_hibrido.py
+
